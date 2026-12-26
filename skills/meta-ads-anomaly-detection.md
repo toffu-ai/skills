@@ -29,7 +29,7 @@ A change must clear **both** gates to count. Either alone produces too many fals
 
 Default absolute floors:
 - **Spend:** half of the campaign's minimum-meaningful daily spend (e.g. if you ignore <$10/day campaigns, the floor is $5 of absolute movement).
-- **CTR:** 0.5 percentage points (0.005). A campaign moving from 1.2% → 1.5% CTR clears this; 1.20% → 1.24% doesn't.
+- **CTR:** 0.5 percentage points (0.005). A campaign moving from 1.2% → 1.8% CTR clears this; 1.20% → 1.24% doesn't.
 - **CPM:** $1 swing.
 - **CPC:** $0.10 swing.
 - **Purchase ROAS:** 0.3x absolute change.
