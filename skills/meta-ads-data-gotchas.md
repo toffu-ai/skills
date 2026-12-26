@@ -22,7 +22,7 @@ Meta's insights API only serves data from the last **37 months**. Anything older
 
 ## Currency minor units everywhere
 
-Most monetary fields (`amount_spent`, `balance`, `spend_cap`, `daily_budget`, `lifetime_budget`) come back as strings in **minor units** — agorot, cents, pence. ₪75.00 ILS is `"7500"`. Divide by 100 to get human-readable amounts. **Exception:** zero-decimal currencies (JPY, KRW, VND, ISK, TWD, CLP, XAF, XOF, UGX) come back as whole units — don't divide. Always read the account's `currency` field first and branch on it.
+Most monetary fields (`amount_spent`, `balance`, `spend_cap`, `daily_budget`, `lifetime_budget`) come back as strings in **minor units** — agorot, cents, pence. ₪75.00 ILS is `"7500"`. Divide by 100 to get human-readable amounts. **Exception:** zero-decimal currencies (CLP, COP, CRC, HUF, IDR, ISK, JPY, KRW, PYG, TWD, VND) come back as whole units — don't divide. Always read the account's `currency` field first and branch on it.
 
 ## Account status codes — many failure states look identical
 

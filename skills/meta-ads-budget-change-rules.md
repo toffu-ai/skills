@@ -28,7 +28,7 @@ A campaign or ad set has either a `daily_budget` or a `lifetime_budget`, never b
 
 ## Currency minor units — the most common arithmetic bug
 
-Meta's API returns and accepts budget values in **minor units** (cents, agorot, pence). $50.00 USD is `5000`, ₪75.00 ILS is `7500`, £30.00 GBP is `3000`. **Zero-decimal currencies** (JPY, KRW, VND, ISK, TWD, CLP, XAF, XOF, UGX) are returned as whole units — 1000 JPY is `1000`, not `100000`.
+Meta's API returns and accepts budget values in **minor units** (cents, agorot, pence). $50.00 USD is `5000`, ₪75.00 ILS is `7500`, £30.00 GBP is `3000`. **Zero-decimal currencies** (CLP, COP, CRC, HUF, IDR, ISK, JPY, KRW, PYG, TWD, VND) are returned as whole units — 1000 JPY is `1000`, not `100000`.
 
 If you read `daily_budget` as `7500` and tell the user "your daily budget is ₪7,500/day" you've just told them they're spending 100x what they actually are. Always:
 
